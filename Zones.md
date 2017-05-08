@@ -4,4 +4,5 @@
 * Desert
 * Lava
 * Barren
+* Poisoned
 * Forest (start)
