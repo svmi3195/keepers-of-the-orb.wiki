@@ -1,5 +1,6 @@
 * Flooded
 * Jungle
+* Swamp
 * Frozen
 * Desert
 * Lava
