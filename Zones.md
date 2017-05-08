@@ -3,5 +3,5 @@
 * Frozen
 * Desert
 * Lava
-* Rocks
+* Barren
 * Forest (start)
