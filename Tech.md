@@ -12,6 +12,9 @@ Use shadows to make it look less flat (http://gamedevwithoutacause.com/?p=495) -
 
 Use dirty rectangles technique
 
+# Objects
+Sprites for some objects (expl., trees) may be drawn already with shadows beneath them
+
 # Objects sketch
 * entity (type; hitpoints)
 * worldObj (zone) inherits from entity (type; hitpoints)
