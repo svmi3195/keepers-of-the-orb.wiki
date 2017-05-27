@@ -3,7 +3,16 @@
 * objects clusters (?)
 * layers (terrain - objects - ui), layer manager
 
-## Objects sketch
+# Tilemap
+
+Projection: orthogonal
+Tiles: 40x40
+
+Use shadows to make it look less flat (http://gamedevwithoutacause.com/?p=495) - maybe can program dynamic shadows?
+
+Use dirty rectangles technique
+
+# Objects sketch
 * entity (type; hitpoints)
 * worldObj (zone) inherits from entity (type; hitpoints)
 * templeObj (destroyable/creatable; loot/materials) inherits from entity (type; hitpoints)
