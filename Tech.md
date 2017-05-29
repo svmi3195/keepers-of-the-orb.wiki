@@ -35,7 +35,7 @@ if several destructables with same hitpoints: search for closest
 # Objects
 Sprites for some objects (expl., trees) may be drawn already with shadows beneath them
 
-# Objects sketch
+### Objects sketch
 * entity (type; hitpoints)
 * worldObj (zone) inherits from entity (type; hitpoints)
 * templeObj (destroyable/creatable; loot/materials) inherits from entity (type; hitpoints)
