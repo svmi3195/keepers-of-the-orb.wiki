@@ -12,6 +12,16 @@ Use shadows to make it look less flat (http://gamedevwithoutacause.com/?p=495) -
 
 Use dirty rectangles technique
 
+# Pathfinding
+
+One source - one destination; All sorce - one destination
+
+A*, Greedy best fit search, Breadth first search, Dijkstra's
+
+> For the typical tower defence maze, entry and exit points are placed at the edge of the field, this means that Dijkstra won't as otherwise waste time by searching a big field in the wrong direction. In conjunction with the maze this means that Dijkstra and A* will search almost the same number of nodes, thus Dijkstra takes the win in this case for being faster per node. ([from here](https://gamedev.stackexchange.com/questions/12826/best-pathfinding-algorithm-for-a-tower-defense-game))
+
+> In Tower Defense games, Jump Point Search and A* find the paths for one enemy at a time. Breadth First Search and Dijkstra's Algorithm find the paths for one map at a time. If you have 1000 enemies on 1 map, Jump Point Search or A* would run 1000 times. Breadth First Search or Dijkstra's Algorithm would run just 1 time. ([from here](https://www.reddit.com/r/programming/comments/2oh4sk/pathfinding_for_tower_defense_from_red_blob_games/))
+
 # Objects
 Sprites for some objects (expl., trees) may be drawn already with shadows beneath them
 
