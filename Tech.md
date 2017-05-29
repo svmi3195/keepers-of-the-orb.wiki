@@ -26,9 +26,9 @@ A*, Greedy best fit search, Breadth first search, Dijkstra's
 
 ### Pseudo
 
-search for path
-if no path: search for destructable object with least hitpoints
-if several destructables with same hitpoints: search for closest
+search for path  
+if no path: search for destructable object with least hitpoints  
+if several destructables with same hitpoints: search for closest  
 
 ***
 
