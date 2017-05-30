@@ -16,7 +16,8 @@ Use dirty rectangles technique
 
 # Pathfinding
 
-Manhattan distance, 4 possible moves from one tile (north, south, east, west) - use for heuristics
+Manhattan distance, 4 possible moves from one tile (north, south, east, west) - use for heuristics  
+Euclidian distance, 8 possible moves (plus diagonals) - for heuristics  
 
 One source - one destination; All sorce - one destination
 
