@@ -16,6 +16,8 @@ Use dirty rectangles technique
 
 # Pathfinding
 
+Manhattan distance, 4 possible moves from one tile (north, south, east, west) - use for heuristics
+
 One source - one destination; All sorce - one destination
 
 A*, Greedy best fit search, Breadth first search, Dijkstra's
