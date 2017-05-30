@@ -5,5 +5,5 @@
 5. Make magic orb sprite
 6. Make Orb object, add to the tilemap
 7. Enable to add "walls" (filled gray rects) on click, switch it back to grass terrain on second click, write update function for tilemap (walls part of terrain level)
-8. Add enemies - black circles, who go from left to right border of the screen
+8. Add enemies - black circles, which go from left to right border of the screen
 9. Add pathfinding for enemies!!! (A* algo)
