@@ -1,6 +1,6 @@
 1. Make Tilemap object **DONE**
 2. App should show generated tilemap grid on keypress **DONE**
-3. Generate (more-less) seamless terrain from tiles **DONE alpha** ([used this](https://www.imgonline.com.ua/eng/make-seamless-texture.php)) 
+3. Generate (more-less) seamless grass terrain from tiles **DONE alpha** ([used this](https://www.imgonline.com.ua/eng/make-seamless-texture.php)) 
 4. Make favicon 
 5. Make magic orb sprite
 6. Make Orb object, add to the tilemap
