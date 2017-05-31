@@ -10,4 +10,4 @@
 8. Write update function for tilemap with walls/grass **DONE alpha**
 8. Add enemies - black circles, which go from left to right border of the screen
 9. Add pathfinding for enemies!!! (A* algo) with 4 ways movement
-10. Add diagonals to pathfinding (8 ways movement)
+. Add diagonals to pathfinding (8 ways movement)
