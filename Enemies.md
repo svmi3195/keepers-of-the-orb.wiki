@@ -2,3 +2,4 @@
 
 * goo/slime
 * mandragora
+* flying scull
