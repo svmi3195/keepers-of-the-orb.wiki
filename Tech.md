@@ -3,6 +3,13 @@
 * objects clusters (?)
 * layers (terrain - objects - ui), layer manager
 
+# Scenes
+
+* start
+* how to play
+* playing
+* game over
+
 # Tilemap
 
 Projection: orthogonal  
