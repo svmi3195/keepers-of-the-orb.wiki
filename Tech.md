@@ -6,7 +6,7 @@
 # Scenes
 
 * start
-* how to play
+* how to play (is it really necessary?)
 * playing
 * game over
 
