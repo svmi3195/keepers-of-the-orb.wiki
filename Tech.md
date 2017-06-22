@@ -6,9 +6,12 @@
 # Scenes
 
 * start
-* how to play (is it really necessary?)
 * playing
 * game over
+
+Maybe:
+* how to play
+* pause/view statistics
 
 # Tilemap
 
