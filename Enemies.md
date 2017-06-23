@@ -2,7 +2,7 @@
 * animals
 * demons
 * golems
-* enchanted weapons
+* enchanted things (weapons, burning wheel)
 * living/enchanted plants/fungi
 * goos
 * undead
