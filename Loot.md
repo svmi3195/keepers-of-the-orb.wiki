@@ -1,0 +1,1 @@
+* transformation potion (mage transforms into some creature for some time or until certain condition is met)
