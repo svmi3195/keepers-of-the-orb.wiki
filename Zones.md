@@ -2,7 +2,17 @@
 
 * temperature (hot-cold)
 * moisture (wet-dry)
-* shadow (light-dark)
+* shadow (0-max)
+* poisoned (0-max)
+
+# Temperature zones
+Lava - Desert - Normal - Tundra - Frozen
+
+# Moisture zones
+if temperature Desert:  
+Jungle - Flooded
+if temperature Normal, Tundra:  
+Swamp - Flooded
 
 ***
 
