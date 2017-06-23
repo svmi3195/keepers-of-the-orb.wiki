@@ -10,9 +10,9 @@ Lava - Desert - Normal - Tundra - Frozen
 
 # Moisture zones
 if temperature Desert:  
-Jungle - Flooded
+  Jungle - Flooded  
 if temperature Normal, Tundra:  
-Swamp - Flooded
+  Swamp - Flooded
 
 ***
 
