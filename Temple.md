@@ -1,3 +1,11 @@
+# Traps/runes/hexes
+* arrow trap
+* fire rune
+* cold rune
+* death hex
+* poison hex
+* explosion hex
+
 # Objects (movables)
 * brazer
 * (stone) bench
