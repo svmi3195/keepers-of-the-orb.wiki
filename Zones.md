@@ -1,3 +1,11 @@
+#Scales
+
+* temperature (hot-cold)
+* moisture (wet-dry)
+* shadow (light-dark)
+
+
+
 # Zone 1: Forest
 
 Terrain: grass (grass with flowers, dirt, sand, water)
