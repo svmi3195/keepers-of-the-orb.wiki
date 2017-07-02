@@ -1,11 +1,13 @@
+# Stage 2
+
+* Make it possible for multiply objects to be able to register on tilemap.
+* Then make more accurate collision detection on shooting.
+* Make enemies gradually take damage and be destroyed when hitpoints = 0.
+* Make UI show what object is selected.
+* Add frags counter to defender characters.
+* Make tilemap re-roll if it has no enemy path.
+* Make on tilemap free good starting point for the mage.
+
 # Stage 1
 
-1. Make Tilemap object **DONE**
-1. App should show generated tilemap grid on keypress **DONE**
-1. Generate (more-less) seamless grass terrain from tiles **DONE alpha** ([used this](https://www.imgonline.com.ua/eng/make-seamless-texture.php)) 
-1. Make favicon: 16x16 (32/32), favicon.ico **DONE alpha** 
-1. Make magic orb sprite
-1. Make Orb object, add to the tilemap (maybe as Objects layer)
-1. Write update function for tilemap with walls/grass **DONE**
-1. Raw A* pathfinding **DONE**
-1. Make main character moving by mouse clicks
+**Finished**. There is randomly generated map, incoming enemies who find their way from the entrance to the magic orb, main character who is able to move and shoot enemies, placeholders for graphics and UI. Very raw, but quite working prototype with all really necessary mechanics.
