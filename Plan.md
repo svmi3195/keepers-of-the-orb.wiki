@@ -10,4 +10,4 @@
 
 # Stage 1
 
-**Finished**. There are: randomly generated map, incoming enemies who find their way from the entrance to the magic orb, main character who is able to move and shoot enemies, placeholders for graphics and UI. Very raw, but quite working prototype with all really necessary mechanics.
+**Finished** (02.07.2017). There are: randomly generated map, incoming enemies who find their way from the entrance to the magic orb, main character who is able to move and shoot enemies, placeholders for graphics and UI. Very raw, but quite working prototype with all really necessary mechanics.
