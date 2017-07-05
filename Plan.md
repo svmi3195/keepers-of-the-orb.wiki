@@ -1,6 +1,6 @@
 # Stage 2
 
-* Make it possible for multiply objects to be able to register on tilemap.
+* Make it possible for multiply objects to be able to register on tilemap. (one X movement - **done**, need to do on Y movement)
 * Then make more accurate collision detection on shooting.
 * Make enemies gradually take damage and be destroyed when hitpoints = 0.
 * Make UI show what object is selected.
