@@ -6,6 +6,7 @@
 * Make enemies gradually take damage and be destroyed when hitpoints = 0.
 * Make UI show what object is selected. **done**
 * Add frags counter to defender characters. **done**
+* Make generic spawn object function. **done**
 * Make tilemap store enemy path and all enemies on creation take path from stored.
 * Make tilemap re-roll on creation if it has no enemy path.
 * Make on tilemap free good starting point for the mage.
