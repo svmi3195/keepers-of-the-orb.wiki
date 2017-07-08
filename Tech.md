@@ -20,6 +20,10 @@ Tiles: 40x40
 
 Use shadows to make it look less flat (http://gamedevwithoutacause.com/?p=495) - maybe can program dynamic shadows?
 
+Seamless tiles tool https://www.imgonline.com.ua/eng/make-seamless-texture.php
+
+Bitmasking https://gamedevelopment.tutsplus.com/tutorials/how-to-use-tile-bitmasking-to-auto-tile-your-level-layouts--cms-25673
+
 Use dirty rectangles technique
 
 ***
