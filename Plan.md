@@ -10,6 +10,8 @@
 * Make tilemap store enemy path and all enemies on creation take path from stored.
 * Make tilemap re-roll on creation if it has no enemy path.
 * Make on tilemap free good starting point for the mage.
+* Add flat mountains texture.
+* Add flat walls texture.
 
 # Stage 1
 
