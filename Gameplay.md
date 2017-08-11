@@ -2,4 +2,4 @@ To avoid enemies cluster near the Orb, as alternative to usual TD "enemies enter
 
 Enemies should be able to shoot at Mage if they see him and can shoot, but they should continue their movement towards the Orb.
 
-A text log (simple line with world's reaction/warning) should be shown at the top (where is mountains border).
+A text log (simple line with world's reaction/warning) should be shown at the top (where is mountains border). Help button should be available at top left (square with ?) toggling instructions on how to play.
