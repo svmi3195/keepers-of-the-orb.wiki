@@ -1,6 +1,10 @@
 # Stage 2
 
-* Make orb field of vision equal one tile + big damage + damage itself on shooting.
+* Make text logo
+* Make enemy texture (scull) **done**
+* Make explosion **done**
+* Make projectiles textures **done**
+* Make orb field of vision equal one tile (**done**) + big damage + damage itself on shooting.
 * Make orb shooting at enemies. **done**
 * Make it possible for multiply objects to be able to register on tilemap. (one X movement - **done**, need to do on Y movement)
 * Then make more accurate collision detection on shooting. **done**
