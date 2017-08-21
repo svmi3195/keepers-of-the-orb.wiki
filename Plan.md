@@ -1,5 +1,6 @@
 # Stage 2
 
+* Make it possible to place runes
 * Make text logo
 * Make enemy texture (scull) **done**
 * Make explosion **done**
