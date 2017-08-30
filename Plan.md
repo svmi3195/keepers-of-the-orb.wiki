@@ -8,6 +8,7 @@
 * Make on tilemap free good starting point for the mage.
 * Make it possible to change mage path while he's moving (basically, recalculate it).
 * Make enemies gradually take damage and be destroyed when hitpoints = 0.
+* Make simple orb texture and simple orb shooting animation **done**
 * Make orb field of vision equal one tile (**done**) + big damage + damage itself on shooting.
 * Make enemy texture (scull) **done**
 * Make explosion **done**
