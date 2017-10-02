@@ -1,5 +1,6 @@
 # Stage 2
 
+* Move objects methods to prototype
 * Make more accurate projectile path calculation
 * Make it possible to place runes
 * Make text logo
@@ -14,7 +15,6 @@
 * Make explosion **done**
 * Make projectiles textures **done**
 * Make orb shooting at enemies. **done**
-* Make it possible for multiply objects to be able to register on tilemap. (one X movement - **done**, need to do on Y movement)
 * Then make more accurate collision detection on shooting. **done**
 * Make UI show what object is selected. **done**
 * Add frags counter to defender characters. **done**
